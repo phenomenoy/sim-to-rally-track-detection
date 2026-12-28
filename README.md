@@ -67,6 +67,7 @@ None of these are claimed yet. Training and cross-domain evaluation have not bee
 ## Materials
 
 - `proposal.md` — full research proposal (Chinese), June 2026: background, data design, evaluation protocol, and limitations in detail.
+- `proposal_en.md` — full research proposal (English translation), June 2026.
 - Original `.docx` proposal and `.pptx` slides are kept locally by the author (binary files are not in this repo).
 
 ## References
