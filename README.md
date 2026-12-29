@@ -68,6 +68,7 @@ None of these are claimed yet. Training and cross-domain evaluation have not bee
 
 - `proposal.md` — full research proposal (Chinese), June 2026: background, data design, evaluation protocol, and limitations in detail.
 - `proposal_en.md` — full research proposal (English translation), June 2026.
+- `dataset/` — hand-annotated labels by the author: 200 frames, 233 boxes (`race_car` 227, `brake_marker` 6), in both YOLO format and CVAT image 1.1 XML. Annotation images are not included.
 - Original `.docx` proposal and `.pptx` slides are kept locally by the author (binary files are not in this repo).
 
 ## References
