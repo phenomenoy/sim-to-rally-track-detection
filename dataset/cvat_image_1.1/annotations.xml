@@ -1,0 +1,1967 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>4535548</id>
+      <size>200</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-10-01 09:06:14.052615+00:00</created>
+      <updated>2026-10-01 16:45:14.461106+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>199</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>4532800</id>
+          <start>0</start>
+          <stop>199</stop>
+          <url>https://app.cvat.ai/api/jobs/4535548/dataset/export/api/jobs/4535548</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>xs988</username>
+        <email>hxssxh0096@gmail.com</email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>brake_marker</name>
+          <color>#596be7</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>blur</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>B0_clear</default_value>
+              <values>B0_clear
+B1_mild
+B2_moderate
+B3_severe</values>
+            </attribute>
+            <attribute>
+              <name>certainty</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>certain</default_value>
+              <values>certain
+needs_review</values>
+            </attribute>
+            <attribute>
+              <name>size_band</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>normal</default_value>
+              <values>normal
+small
+micro</values>
+            </attribute>
+            <attribute>
+              <name>truncated</name>
+              <mutable>False</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>true
+false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>race_car</name>
+          <color>#c72392</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>blur</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>B0_clear</default_value>
+              <values>B0_clear
+B1_mild
+B2_moderate
+B3_severe</values>
+            </attribute>
+            <attribute>
+              <name>certainty</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>certain</default_value>
+              <values>certain
+needs_review</values>
+            </attribute>
+            <attribute>
+              <name>size_band</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>normal</default_value>
+              <values>normal
+small
+micro</values>
+            </attribute>
+            <attribute>
+              <name>truncated</name>
+              <mutable>False</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>true
+false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>track_marker</name>
+          <color>#f6103e</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>subtype</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>board_like</default_value>
+              <values>board_like
+post_like</values>
+            </attribute>
+            <attribute>
+              <name>blur</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>B0_clear</default_value>
+              <values>B0_clear
+B1_mild
+B2_moderate
+B3_severe</values>
+            </attribute>
+            <attribute>
+              <name>certainty</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>certain</default_value>
+              <values>certain
+needs_review</values>
+            </attribute>
+            <attribute>
+              <name>size_band</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>normal</default_value>
+              <values>normal
+small
+micro</values>
+            </attribute>
+            <attribute>
+              <name>truncated</name>
+              <mutable>False</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>true
+false</values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-10-01 16:57:44.204768+00:00</dumped>
+  </meta>
+  <image id="0" name="A001.png" width="1280" height="720">
+    <box label="brake_marker" source="manual" occluded="0" xtl="522.18" ytl="350.11" xbr="550.25" ybr="365.54" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="1" name="A002.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="1063.54" ytl="536.46" xbr="1137.08" ybr="584.25" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="2" name="A003.png" width="1920" height="1080">
+  </image>
+  <image id="3" name="A004.png" width="1920" height="1080">
+  </image>
+  <image id="4" name="A005.png" width="3840" height="2160">
+  </image>
+  <image id="5" name="A006.png" width="3840" height="2160">
+  </image>
+  <image id="6" name="A007.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="1004.21" ytl="321.05" xbr="1054.74" ybr="342.11" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+  </image>
+  <image id="7" name="A008.png" width="1920" height="1080">
+  </image>
+  <image id="8" name="A009.png" width="3840" height="1545">
+    <box label="race_car" source="manual" occluded="0" xtl="1827.58" ytl="795.58" xbr="2337.05" ybr="1107.16" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="9" name="A010.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="1286.30" ytl="308.42" xbr="1324.21" ybr="329.47" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="10" name="A011.png" width="1920" height="1080">
+    <box label="brake_marker" source="manual" occluded="0" xtl="795.79" ytl="489.47" xbr="831.58" ybr="508.42" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="11" name="A012.png" width="3840" height="1545">
+    <box label="race_car" source="manual" occluded="0" xtl="1401.90" ytl="795.58" xbr="1751.37" ybr="985.05" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="564.00" ytl="825.05" xbr="841.90" ybr="892.42" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="12" name="A013.png" width="3840" height="1545">
+    <box label="race_car" source="manual" occluded="0" xtl="2208.41" ytl="841.81" xbr="2356.46" ybr="924.06" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="13" name="A014.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="431.99" ytl="324.86" xbr="501.90" ybr="353.65" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="14" name="A015.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="948.12" ytl="520.20" xbr="1036.54" ybr="573.67" z_order="0">
+      <attribute name="blur">B2_moderate</attribute>
+      <attribute name="certainty">needs_review</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="15" name="A016.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="898.77" ytl="588.06" xbr="1077.66" ybr="676.48" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="867.36" ytl="613.94" xbr="899.45" ybr="622.79" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="790.08" ytl="610.27" xbr="821.80" ybr="627.41" z_order="0">
+      <attribute name="blur">B2_moderate</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="711.23" ytl="620.56" xbr="755.80" ybr="632.56" z_order="0">
+      <attribute name="blur">B2_moderate</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="16" name="A017.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="605.10" ytl="485.45" xbr="837.49" ybr="631.45" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1205.56" ytl="444.33" xbr="1812.16" ybr="596.49" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="802.64" ytl="502.47" xbr="886.93" ybr="564.94" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="576.50" ytl="510.40" xbr="635.05" ybr="539.16" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="537.87" ytl="503.46" xbr="577.54" ybr="538.17" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="17" name="A018.png" width="1920" height="1080">
+  </image>
+  <image id="18" name="A019.png" width="1920" height="1080">
+  </image>
+  <image id="19" name="A020.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="874.14" ytl="480.14" xbr="1183.38" ybr="608.10" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="20" name="A021.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="525.81" ytl="476.58" xbr="715.97" ybr="604.54" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="925.68" ytl="528.12" xbr="963.00" ybr="561.89" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="970.11" ytl="537.01" xbr="1019.87" ybr="565.44" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="21" name="A022.png" width="3840" height="1545">
+  </image>
+  <image id="22" name="A023.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="900.80" ytl="517.46" xbr="1041.20" ybr="606.32" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="23" name="A024.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="943.45" ytl="526.34" xbr="1032.31" ybr="579.66" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="24" name="A025.png" width="1280" height="720">
+  </image>
+  <image id="25" name="A026.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="918.57" ytl="521.01" xbr="993.21" ybr="572.55" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="26" name="A027.png" width="1920" height="1080">
+  </image>
+  <image id="27" name="A028.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="966.56" ytl="183.34" xbr="1046.53" ybr="206.45" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="911.46" ytl="185.12" xbr="945.23" ybr="197.56" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="28" name="A029.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="854.60" ytl="505.02" xbr="1106.96" ybr="618.76" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1090.96" ytl="533.45" xbr="1158.49" ybr="570.77" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1169.16" ytl="540.56" xbr="1224.25" ybr="570.77" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="29" name="A030.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="904.35" ytl="554.78" xbr="966.56" ybr="592.10" z_order="0">
+      <attribute name="blur">B2_moderate</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="30" name="A031.png" width="1280" height="720">
+  </image>
+  <image id="31" name="A032.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="769.29" ytl="540.56" xbr="838.60" ybr="576.11" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="623.56" ytl="540.56" xbr="691.09" ybr="567.22" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="545.36" ytl="542.34" xbr="591.57" ybr="569.00" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="32" name="A033.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="929.24" ytl="211.78" xbr="1016.32" ybr="259.76" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="33" name="A034.png" width="1920" height="1080">
+  </image>
+  <image id="34" name="A035.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="826.16" ytl="359.29" xbr="877.70" ybr="387.72" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="35" name="A036.png" width="3840" height="2160">
+    <box label="brake_marker" source="manual" occluded="0" xtl="1791.00" ytl="206.80" xbr="1844.32" ybr="249.46" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="36" name="A037.png" width="1920" height="1080">
+    <box label="brake_marker" source="manual" occluded="0" xtl="1016.32" ytl="537.01" xbr="1074.97" ybr="586.77" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="37" name="A038.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="492.04" ytl="481.91" xbr="705.31" ybr="629.42" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="799.50" ytl="522.79" xbr="881.25" ybr="570.77" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="909.69" ytl="522.79" xbr="950.56" ybr="551.23" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="963.00" ytl="521.01" xbr="1051.86" ybr="579.66" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="38" name="A039.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="907.91" ytl="517.46" xbr="954.12" ybr="544.12" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="858.82" ytl="520.85" xbr="881.68" ybr="535.14" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="837.38" ytl="519.42" xbr="851.67" ybr="528.71" z_order="0">
+      <attribute name="blur">B2_moderate</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="39" name="A040.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="816.13" ytl="592.81" xbr="875.62" ybr="632.47" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="691.18" ytl="603.72" xbr="722.91" ybr="615.62" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="662.42" ytl="600.74" xbr="697.13" ybr="613.63" z_order="0">
+      <attribute name="blur">B2_moderate</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="40" name="A041.png" width="1280" height="720">
+  </image>
+  <image id="41" name="A042.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="831.00" ytl="605.70" xbr="890.50" ybr="630.49" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="740.76" ytl="604.71" xbr="786.38" ybr="630.49" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="667.38" ytl="604.71" xbr="695.14" ybr="622.56" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="647.55" ytl="607.68" xbr="668.37" ybr="622.56" z_order="0">
+      <attribute name="blur">B2_moderate</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="42" name="A043.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="925.20" ytl="484.70" xbr="972.80" ybr="519.43" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="991.65" ytl="491.66" xbr="1013.46" ybr="504.55" z_order="0">
+      <attribute name="blur">B2_moderate</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="43" name="A044.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="1096.76" ytl="267.55" xbr="1142.38" ybr="293.33" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="44" name="A045.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="713.99" ytl="465.88" xbr="858.77" ybr="547.19" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="943.10" ytl="477.78" xbr="1116.59" ybr="558.10" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="922.23" ytl="483.73" xbr="971.81" ybr="525.38" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="880.58" ytl="481.74" xbr="920.25" ybr="508.52" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="45" name="A046.png" width="1920" height="1080">
+  </image>
+  <image id="46" name="A047.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="906.67" ytl="526.70" xbr="1098.60" ybr="617.34" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="791.15" ytl="528.48" xbr="908.44" ybr="587.12" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="668.52" ytl="539.14" xbr="746.72" ybr="567.58" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="595.66" ytl="539.14" xbr="647.19" ybr="567.58" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="47" name="A048.png" width="1920" height="1080">
+  </image>
+  <image id="48" name="A049.png" width="1920" height="1080">
+  </image>
+  <image id="49" name="A050.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="969.22" ytl="196.32" xbr="1205.59" ybr="318.95" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="926.57" ytl="215.87" xbr="992.33" ybr="246.08" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="50" name="A051.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="1008.32" ytl="313.61" xbr="1072.30" ybr="345.60" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="51" name="A052.png" width="1920" height="1080">
+  </image>
+  <image id="52" name="A053.png" width="1920" height="1080">
+  </image>
+  <image id="53" name="A054.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="990.55" ytl="505.55" xbr="1024.32" ybr="533.99" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="54" name="A055.png" width="1920" height="1080">
+  </image>
+  <image id="55" name="A056.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="1081.19" ytl="507.33" xbr="1130.95" ybr="537.54" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1177.33" ytl="498.44" xbr="1235.98" ybr="525.10" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="56" name="A057.png" width="1920" height="1080">
+  </image>
+  <image id="57" name="A058.png" width="1920" height="1080">
+  </image>
+  <image id="58" name="A059.png" width="3840" height="2160">
+  </image>
+  <image id="59" name="A060.png" width="1920" height="1080">
+  </image>
+  <image id="60" name="A061.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="997.84" ytl="247.86" xbr="1028.05" ybr="267.41" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="61" name="A062.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="832.56" ytl="470.01" xbr="1250.20" ybr="617.51" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1186.22" ytl="503.77" xbr="1472.35" ybr="597.97" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1536.33" ytl="500.22" xbr="1708.72" ybr="596.19" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="62" name="A063.png" width="1920" height="1080">
+  </image>
+  <image id="63" name="A064.png" width="1920" height="1080">
+  </image>
+  <image id="64" name="A065.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="795.23" ytl="446.90" xbr="878.76" ybr="491.33" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="65" name="A066.png" width="3840" height="1545">
+  </image>
+  <image id="66" name="A067.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="956.96" ytl="519.77" xbr="1072.48" ybr="590.86" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="67" name="A068.png" width="3840" height="2160">
+  </image>
+  <image id="68" name="A069.png" width="1920" height="1080">
+  </image>
+  <image id="69" name="A070.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="930.30" ytl="521.55" xbr="985.40" ybr="569.53" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="70" name="A071.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="939.01" ytl="528.65" xbr="1058.08" ybr="606.85" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="71" name="A072.png" width="3840" height="1545">
+    <box label="race_car" source="manual" occluded="0" xtl="2034.48" ytl="854.42" xbr="2222.86" ybr="968.16" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="72" name="A073.png" width="1280" height="720">
+  </image>
+  <image id="73" name="A074.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="932.08" ytl="509.11" xbr="1042.27" ybr="565.98" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="74" name="A075.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="750.80" ytl="475.34" xbr="1047.60" ybr="608.63" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="75" name="A076.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="896.54" ytl="541.10" xbr="955.18" ybr="576.64" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="76" name="A077.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="788.13" ytl="297.62" xbr="912.53" ybr="349.16" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="77" name="A078.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="951.45" ytl="423.80" xbr="1294.50" ybr="546.43" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1276.68" ytl="462.90" xbr="1374.42" ybr="539.32" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="78" name="A079.png" width="1920" height="1080">
+  </image>
+  <image id="79" name="A080.png" width="3840" height="1545">
+    <box label="race_car" source="manual" occluded="0" xtl="2144.66" ytl="825.98" xbr="2279.73" ybr="889.96" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="80" name="A081.png" width="1920" height="1080">
+  </image>
+  <image id="81" name="A082.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="992.33" ytl="512.66" xbr="1184.26" ybr="592.63" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="944.34" ytl="516.21" xbr="986.99" ybr="551.76" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="82" name="A083.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="1257.13" ytl="343.83" xbr="1319.33" ybr="375.82" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="83" name="A084.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="729.92" ytl="520.20" xbr="925.41" ybr="610.84" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="902.00" ytl="539.41" xbr="947.37" ybr="565.42" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="942.95" ytl="543.84" xbr="972.27" ybr="559.88" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="84" name="A085.png" width="1920" height="1080">
+  </image>
+  <image id="85" name="A086.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="861.15" ytl="159.53" xbr="1127.61" ybr="321.31" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1213.26" ytl="166.66" xbr="1308.43" ybr="230.90" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1289.40" ytl="169.04" xbr="1510.66" ybr="266.59" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="86" name="A087.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="830.22" ytl="173.80" xbr="1044.34" ybr="307.04" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1101.44" ytl="197.59" xbr="1270.36" ybr="252.32" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1027.69" ytl="202.35" xbr="1094.30" ybr="230.90" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="87" name="A088.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="854.01" ytl="516.40" xbr="1022.93" ybr="628.22" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="88" name="A089.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="903.97" ytl="502.10" xbr="965.83" ybr="547.33" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="818.32" ytl="506.89" xbr="873.04" ybr="533.06" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="89" name="A090.png" width="1920" height="1080">
+  </image>
+  <image id="90" name="A091.png" width="1920" height="1080">
+  </image>
+  <image id="91" name="A092.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="480.48" ytl="414.10" xbr="754.08" ybr="573.50" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="725.53" ytl="476.00" xbr="887.30" ybr="535.44" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1056.24" ytl="468.82" xbr="1365.53" ybr="583.02" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="942.04" ytl="490.23" xbr="992.00" ybr="523.54" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="92" name="A093.png" width="1920" height="1080">
+  </image>
+  <image id="93" name="A094.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="1027.69" ytl="533.06" xbr="1134.75" ybr="587.78" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="94" name="A095.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="927.76" ytl="376.03" xbr="987.24" ybr="397.44" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="95" name="A096.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="1065.75" ytl="487.85" xbr="1225.16" ybr="573.50" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1291.78" ytl="523.54" xbr="1441.66" ybr="573.50" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="96" name="A097.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="844.49" ytl="418.86" xbr="894.45" ybr="449.79" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="97" name="A098.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="951.55" ytl="547.33" xbr="1125.23" ybr="659.15" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1120.05" ytl="563.13" xbr="1198.90" ybr="622.30" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1282.04" ytl="574.28" xbr="1375.46" ybr="608.56" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="98" name="A099.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="849.81" ytl="541.84" xbr="1187.73" ybr="689.30" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1465.75" ytl="612.50" xbr="1562.51" ybr="647.83" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1387.41" ytl="612.50" xbr="1464.21" ybr="646.29" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1579.41" ytl="618.64" xbr="1706.90" ybr="653.97" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1731.12" ytl="623.55" xbr="1879.86" ybr="664.21" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="99" name="A100.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="873.47" ytl="355.99" xbr="1099.26" ybr="465.04" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="590.84" ytl="382.10" xbr="732.15" ybr="457.36" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="721.40" ytl="402.07" xbr="819.71" ybr="457.36" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="828.92" ytl="415.89" xbr="879.60" ybr="455.80" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="100" name="A101.png" width="3840" height="2160">
+  </image>
+  <image id="101" name="A102.png" width="1920" height="1080">
+  </image>
+  <image id="102" name="A103.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="941.05" ytl="528.02" xbr="1020.92" ybr="564.88" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">needs_review</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="103" name="A104.png" width="3840" height="2160">
+  </image>
+  <image id="104" name="A105.png" width="1920" height="1080">
+  </image>
+  <image id="105" name="A106.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="951.80" ytl="549.52" xbr="1042.43" ybr="592.53" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">needs_review</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="106" name="A107.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="899.58" ytl="547.99" xbr="982.52" ybr="592.53" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="819.71" ytl="558.74" xbr="847.35" ybr="572.56" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="107" name="A108.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="899.58" ytl="506.10" xbr="1098.00" ybr="629.39" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1089.58" ytl="531.51" xbr="1133.76" ybr="562.24" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1125.43" ytl="534.07" xbr="1160.00" ybr="558.40" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1164.49" ytl="534.71" xbr="1194.58" ybr="552.00" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="108" name="A109.png" width="1280" height="720">
+  </image>
+  <image id="109" name="A110.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="1110.56" ytl="148.84" xbr="1326.47" ybr="272.22" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="110" name="A111.png" width="1920" height="1080">
+  </image>
+  <image id="111" name="A112.png" width="1920" height="1080">
+  </image>
+  <image id="112" name="A113.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="551.25" ytl="251.66" xbr="886.43" ybr="331.85" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="113" name="A114.png" width="1920" height="1080">
+  </image>
+  <image id="114" name="A115.png" width="3840" height="1545">
+  </image>
+  <image id="115" name="A116.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="941.95" ytl="590.94" xbr="1059.15" ybr="656.74" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="116" name="A117.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="933.73" ytl="508.63" xbr="990.29" ybr="540.34" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="995.44" ytl="512.05" xbr="1025.43" ybr="530.91" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="117" name="A118.png" width="1920" height="1080">
+  </image>
+  <image id="118" name="A119.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="973.31" ytl="535.05" xbr="1076.39" ybr="591.92" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1061.90" ytl="538.73" xbr="1100.64" ybr="576.03" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1092.03" ytl="536.81" xbr="1130.29" ybr="568.85" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1125.03" ytl="541.12" xbr="1169.98" ybr="564.07" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="119" name="A120.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="922.64" ytl="525.31" xbr="1021.31" ybr="571.20" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="842.06" ytl="534.37" xbr="885.10" ybr="558.76" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">needs_review</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="884.10" ytl="535.33" xbr="913.27" ybr="556.37" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">needs_review</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="120" name="A121.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="912.54" ytl="517.60" xbr="997.50" ybr="569.37" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="121" name="A122.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="962.98" ytl="593.26" xbr="1021.40" ybr="631.76" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="122" name="A123.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="885.99" ytl="576.01" xbr="921.83" ybr="597.25" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="814.30" ytl="553.44" xbr="838.20" ybr="566.71" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="123" name="A124.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="911.21" ytl="512.29" xbr="964.31" ybr="540.16" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="863.42" ytl="513.61" xbr="887.31" ybr="524.23" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="124" name="A125.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="986.90" ytl="530.87" xbr="1017.41" ybr="550.78" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="125" name="A126.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="1028.03" ytl="290.59" xbr="1167.42" ybr="383.51" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="126" name="A127.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="949.71" ytl="589.28" xbr="1042.64" ybr="638.40" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1038.65" ytl="603.89" xbr="1103.70" ybr="642.38" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1114.32" ytl="606.54" xbr="1191.32" ybr="635.75" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="127" name="A128.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="647.03" ytl="510.96" xbr="798.37" ybr="582.64" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="921.83" ytl="525.56" xbr="1036.00" ybr="585.30" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="840.85" ytl="526.89" xbr="896.61" ybr="554.77" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="128" name="A129.png" width="1920" height="1080">
+  </image>
+  <image id="129" name="A130.png" width="3840" height="1545">
+  </image>
+  <image id="130" name="A131.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="862.10" ytl="497.37" xbr="1116.67" ybr="613.95" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="131" name="A132.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="1052.43" ytl="445.03" xbr="1347.45" ybr="599.67" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1333.17" ytl="459.30" xbr="1537.78" ybr="540.20" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1504.47" ytl="461.68" xbr="1635.33" ybr="530.68" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="132" name="A133.png" width="1280" height="720">
+  </image>
+  <image id="133" name="A134.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="997.42" ytl="521.41" xbr="1095.72" ybr="576.71" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">needs_review</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="134" name="A135.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="1089.58" ytl="175.81" xbr="1304.62" ybr="284.87" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="983.60" ytl="191.17" xbr="1089.58" ybr="229.57" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="135" name="A136.png" width="1920" height="1080">
+  </image>
+  <image id="136" name="A137.png" width="1920" height="1080">
+  </image>
+  <image id="137" name="A138.png" width="1920" height="1080">
+  </image>
+  <image id="138" name="A139.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="927.14" ytl="520.62" xbr="1116.32" ybr="615.20" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1161.56" ytl="526.78" xbr="1231.47" ybr="580.25" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="139" name="A140.png" width="1920" height="1080">
+  </image>
+  <image id="140" name="A141.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="1042.29" ytl="247.10" xbr="1241.80" ybr="323.21" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="141" name="A142.png" width="3840" height="1545">
+  </image>
+  <image id="142" name="A143.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="927.14" ytl="518.56" xbr="1032.01" ybr="588.47" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="143" name="A144.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="774.98" ytl="475.38" xbr="1025.84" ybr="590.53" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="538.51" ytl="506.22" xbr="647.49" ybr="565.85" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="144" name="A145.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="977.42" ytl="499.76" xbr="1020.95" ybr="523.45" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1024.15" ytl="503.60" xbr="1038.88" ybr="517.04" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="145" name="A146.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="309.35" ytl="499.69" xbr="671.90" ybr="616.98" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="146" name="A147.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="899.38" ytl="508.57" xbr="1071.77" ybr="602.76" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="147" name="A148.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="940.25" ytl="487.25" xbr="993.57" ybr="528.12" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="148" name="A149.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="943.81" ytl="513.90" xbr="1014.90" ybr="547.67" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="149" name="A150.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="799.86" ytl="240.22" xbr="947.36" ybr="313.08" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="927.16" ytl="232.92" xbr="987.34" ybr="255.97" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="150" name="A151.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="1022.72" ytl="560.82" xbr="1095.58" ybr="591.03" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1168.45" ytl="560.82" xbr="1212.88" ybr="594.59" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="151" name="A152.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="990.73" ytl="523.50" xbr="1120.46" ybr="587.48" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1104.10" ytl="524.38" xbr="1208.22" ybr="577.93" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="152" name="A153.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="906.31" ytl="495.78" xbr="1082.25" ybr="609.52" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="153" name="A154.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="598.85" ytl="193.65" xbr="716.15" ybr="250.52" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="154" name="A155.png" width="1280" height="720">
+  </image>
+  <image id="155" name="A156.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="945.41" ytl="485.11" xbr="995.17" ybr="518.88" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="156" name="A157.png" width="3840" height="2160">
+  </image>
+  <image id="157" name="A158.png" width="3840" height="2160">
+  </image>
+  <image id="158" name="A159.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="927.64" ytl="565.09" xbr="1082.25" ybr="661.06" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="600.63" ytl="554.42" xbr="755.25" ybr="632.62" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="776.57" ytl="581.08" xbr="844.11" ybr="621.96" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="854.77" ytl="582.86" xbr="909.86" ybr="621.96" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="159" name="A160.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="892.09" ytl="561.53" xbr="1092.92" ybr="666.39" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="160" name="A161.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="880.11" ytl="474.73" xbr="954.37" ybr="509.94" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="161" name="A162.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="901.99" ytl="516.24" xbr="1071.80" ybr="593.12" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="832.12" ytl="536.70" xbr="896.30" ybr="564.92" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="759.63" ytl="533.93" xbr="832.67" ybr="563.26" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="718.68" ytl="538.36" xbr="771.25" ybr="559.94" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="666.67" ytl="537.25" xbr="720.90" ybr="562.70" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="605.99" ytl="537.94" xbr="662.55" ybr="560.22" z_order="0">
+      <attribute name="blur">B2_moderate</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="547.71" ytl="536.22" xbr="600.85" ybr="561.93" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="162" name="A163.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="909.39" ytl="225.97" xbr="983.09" ybr="256.82" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="163" name="A164.png" width="1920" height="1080">
+  </image>
+  <image id="164" name="A165.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="831.39" ytl="512.23" xbr="1056.80" ybr="614.22" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="617.13" ytl="538.79" xbr="723.40" ybr="579.08" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="528.00" ytl="535.37" xbr="585.42" ybr="568.79" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="165" name="A166.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="712.26" ytl="142.83" xbr="785.11" ybr="189.11" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="668.55" ytl="153.12" xbr="695.12" ybr="174.54" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="644.93" ytl="162.30" xbr="668.24" ybr="174.24" z_order="0">
+      <attribute name="blur">B2_moderate</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="166" name="A167.png" width="3840" height="2160">
+  </image>
+  <image id="167" name="A168.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="952.70" ytl="485.81" xbr="1017.87" ybr="543.31" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="168" name="A169.png" width="3840" height="2160">
+  </image>
+  <image id="169" name="A170.png" width="1280" height="720">
+  </image>
+  <image id="170" name="A171.png" width="1920" height="1080">
+  </image>
+  <image id="171" name="A172.png" width="1920" height="1080">
+  </image>
+  <image id="172" name="A173.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="1028.42" ytl="365.69" xbr="1104.21" ybr="408.21" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="173" name="A174.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="914.94" ytl="520.19" xbr="1057.40" ybr="612.95" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1039.17" ytl="533.44" xbr="1115.37" ybr="576.51" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="174" name="A175.png" width="3840" height="2160">
+  </image>
+  <image id="175" name="A176.png" width="1920" height="1080">
+  </image>
+  <image id="176" name="A177.png" width="1920" height="1080">
+  </image>
+  <image id="177" name="A178.png" width="1920" height="1080">
+  </image>
+  <image id="178" name="A179.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="628.19" ytl="472.15" xbr="1029.07" ybr="614.61" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="508.92" ytl="497.00" xbr="671.26" ybr="593.07" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="179" name="A180.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="767.34" ytl="150.78" xbr="1141.71" ybr="298.21" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="180" name="A181.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="861.90" ytl="463.87" xbr="1153.47" ybr="579.82" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="181" name="A182.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="933.16" ytl="511.90" xbr="1060.71" ybr="584.79" z_order="0">
+      <attribute name="blur">B2_moderate</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="182" name="A183.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="974.60" ytl="480.43" xbr="1117.03" ybr="556.60" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="183" name="A184.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="865.24" ytl="192.20" xbr="971.26" ybr="251.83" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="184" name="A185.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="842.00" ytl="238.58" xbr="981.20" ybr="289.93" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1049.26" ytl="219.80" xbr="1092.40" ybr="238.98" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="185" name="A186.png" width="3840" height="1545">
+  </image>
+  <image id="186" name="A187.png" width="1920" height="1080">
+  </image>
+  <image id="187" name="A188.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="954.50" ytl="540.67" xbr="1059.53" ybr="599.15" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1056.48" ytl="543.60" xbr="1111.60" ybr="571.93" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1107.29" ytl="541.58" xbr="1156.52" ybr="563.83" z_order="0">
+      <attribute name="blur">B2_moderate</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1150.68" ytl="540.68" xbr="1197.88" ybr="560.24" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="188" name="A189.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="931.97" ytl="508.04" xbr="1061.38" ybr="586.98" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="189" name="A190.png" width="1920" height="1080">
+  </image>
+  <image id="190" name="A191.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="977.74" ytl="496.16" xbr="1020.27" ybr="524.19" z_order="0">
+      <attribute name="blur">B2_moderate</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="191" name="A192.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="957.44" ytl="528.06" xbr="1024.14" ybr="566.72" z_order="0">
+      <attribute name="blur">B2_moderate</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="935.24" ytl="530.89" xbr="964.14" ybr="557.93" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">micro</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="192" name="A193.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="904.67" ytl="489.15" xbr="1057.37" ybr="595.26" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="193" name="A194.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="1098.49" ytl="528.09" xbr="1153.03" ybr="552.80" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="1153.97" ytl="527.63" xbr="1198.72" ybr="552.34" z_order="0">
+      <attribute name="blur">B1_mild</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="194" name="A195.png" width="1280" height="720">
+    <box label="brake_marker" source="manual" occluded="0" xtl="392.55" ytl="355.22" xbr="466.42" ybr="400.14" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="195" name="A196.png" width="3840" height="1545">
+  </image>
+  <image id="196" name="A197.png" width="1920" height="1080">
+    <box label="brake_marker" source="manual" occluded="0" xtl="674.14" ytl="402.68" xbr="722.05" ybr="441.60" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">small</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="race_car" source="manual" occluded="0" xtl="874.77" ytl="441.61" xbr="1123.32" ybr="579.36" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="197" name="A198.png" width="1920" height="1080">
+    <box label="race_car" source="manual" occluded="0" xtl="937.72" ytl="514.72" xbr="1022.78" ybr="586.25" z_order="0">
+      <attribute name="blur">B0_clear</attribute>
+      <attribute name="certainty">certain</attribute>
+      <attribute name="size_band">normal</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="198" name="A199.png" width="1280" height="720">
+  </image>
+  <image id="199" name="A200.png" width="1280" height="720">
+  </image>
+</annotations>
